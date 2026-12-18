@@ -23,14 +23,10 @@ function Contact() {
     return (
         <>
             <div className="contact">
-
-                {/* Contact Banner */}
                 <div className="contact-hero">
                     <h1>Contact Us</h1>
                     <p>We would love to hear from you!</p>
                 </div>
-
-                {/* Contact Information */}
                 <div className="contact-info">
 
                     <div className="info-card">
@@ -52,8 +48,6 @@ function Contact() {
                     </div>
 
                 </div>
-
-                {/* Contact Form */}
                 <div className="contact-container">
 
                     <div className="contact-text">

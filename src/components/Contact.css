@@ -4,8 +4,6 @@
     font-family: Arial, sans-serif;
 }
 
-
-
 .contact-hero {
     background: linear-gradient(120deg, #fff0e5, #ffe1d2);
     text-align: center;
@@ -22,8 +20,6 @@
     font-size: 20px;
     color: #444;
 }
-
-/* Information Cards */
 
 .contact-info {
     display: flex;

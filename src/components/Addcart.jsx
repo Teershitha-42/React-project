@@ -1,8 +1,6 @@
 
 import './Addcart.css';
-
 function Addcart({ addcart, setaddcart }) {
-
     function increase(id) {
         setaddcart(addcart.map((x) =>
             x.id === id
@@ -123,15 +121,9 @@ function Addcart({ addcart, setaddcart }) {
 
                     </div>
 
-
-                    {/* RIGHT SIDE - ORDER SUMMARY */}
-
                     <div className="cart-right">
-
                         <div className="summary-card">
-
                             <h2>Order Summary</h2>
-
                             <div className="summary-row">
                                 <span>Total Items</span>
                                 <span>{totalItems}</span>

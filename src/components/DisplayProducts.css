@@ -1,6 +1,4 @@
 
-/* PRODUCT CONTAINER */
-
 .food-container {
     display: flex;
     justify-content: center;
@@ -10,8 +8,6 @@
     padding: 40px 5%;
     background-color: #f8f9fa;
 }
-
-/* PRODUCT CARD */
 
 .food-card {
     width: 270px;
@@ -27,15 +23,12 @@
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
-/* PRODUCT IMAGE */
-
 .food-card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
 }
 
-/* PRODUCT DETAILS */
 
 .food-details {
     padding: 18px;
@@ -59,9 +52,6 @@
     margin: 8px 0;
     line-height: 1.5;
 }
-
-/* ADD TO CART BUTTON */
-
 .add-btn {
     width: 100%;
     padding: 12px;
@@ -79,8 +69,6 @@
 .add-btn:hover {
     background-color: #e66b0c;
 }
-
-/* CATEGORY LINKS */
 
 .pro ul {
     display: flex;
@@ -103,8 +91,6 @@
     color: #fc8019;
 }
 
-/* CART LINK */
-
 .ca {
     display: inline-flex;
     justify-content: center;
@@ -121,9 +107,6 @@
     cursor: pointer;
     margin-top: 12px;
 }
-
-/* RESPONSIVE DESIGN */
-
 @media (max-width: 600px) {
 
     .food-container {
